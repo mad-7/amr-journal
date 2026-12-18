@@ -1,0 +1,23 @@
+300 rows with series
+12 attack variants; default ranking top-3 weakest (lowest score): ['sensor_manipulation/phantom_obstacle', 'false_status/phantom_busy', 'actuation_stop/adaptive']
+max |rescored - stored| with default choices: 0.00e+00
+
+One-at-a-time changes of the scoring parameters:
+parameter                value  rank corr  mean score shift
+rto                        150      0.958             -6.11
+rto                        450      0.951             +1.50
+rto                        600      0.972             +1.42
+detect_target               15      0.965             -0.67
+detect_target               60      0.979             +0.57
+recovery_thresh            0.7      0.993             +0.27
+recovery_thresh            0.9      1.000             -0.68
+recovery_window             50      1.000             -0.38
+recovery_window            200      0.993             -1.19
+sustain                     30      0.986             +0.44
+sustain                    120      0.916             -7.15
+safety_budget                5      1.000             -1.82
+safety_budget               20      0.993             +1.98
+
+Random weights (500 Dirichlet draws, concentration 20.0 around the defaults):
+  rank correlation: median 0.972, 5th percentile 0.867, min 0.566
+  mean score shift: median -0.05, range -12.63 .. +6.90

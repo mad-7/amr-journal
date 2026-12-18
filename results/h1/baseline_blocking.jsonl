@@ -1,0 +1,15 @@
+{"n": 16, "seed": 1, "tp": 339.42857142857144, "max_blocked_streak": 18, "blocked_at_end": 2, "near_collisions": 2, "obstruction_blocks": 7, "move_aborts": 0, "yields": 1, "replans": 10}
+{"n": 16, "seed": 0, "tp": 329.1428571428571, "max_blocked_streak": 108, "blocked_at_end": 0, "near_collisions": 8, "obstruction_blocks": 18, "move_aborts": 3, "yields": 8, "replans": 54}
+{"n": 20, "seed": 0, "tp": 406.2857142857143, "max_blocked_streak": 30, "blocked_at_end": 0, "near_collisions": 6, "obstruction_blocks": 24, "move_aborts": 0, "yields": 15, "replans": 13}
+{"n": 20, "seed": 1, "tp": 424.2857142857143, "max_blocked_streak": 16, "blocked_at_end": 0, "near_collisions": 6, "obstruction_blocks": 23, "move_aborts": 1, "yields": 12, "replans": 8}
+{"n": 20, "seed": 2, "tp": 383.1428571428571, "max_blocked_streak": 103, "blocked_at_end": 5, "near_collisions": 25, "obstruction_blocks": 61, "move_aborts": 4, "yields": 21, "replans": 35}
+{"n": 16, "seed": 4, "tp": 349.7142857142857, "max_blocked_streak": 10, "blocked_at_end": 0, "near_collisions": 5, "obstruction_blocks": 10, "move_aborts": 0, "yields": 6, "replans": 6}
+{"n": 12, "seed": 0, "tp": 262.2857142857143, "max_blocked_streak": 0, "blocked_at_end": 0, "near_collisions": 0, "obstruction_blocks": 0, "move_aborts": 0, "yields": 0, "replans": 0}
+{"n": 16, "seed": 2, "tp": 342.0, "max_blocked_streak": 75, "blocked_at_end": 0, "near_collisions": 11, "obstruction_blocks": 26, "move_aborts": 1, "yields": 11, "replans": 30}
+{"n": 16, "seed": 3, "tp": 352.2857142857143, "max_blocked_streak": 81, "blocked_at_end": 0, "near_collisions": 7, "obstruction_blocks": 16, "move_aborts": 1, "yields": 5, "replans": 15}
+{"n": 20, "seed": 3, "tp": 349.7142857142857, "max_blocked_streak": 111, "blocked_at_end": 0, "near_collisions": 21, "obstruction_blocks": 77, "move_aborts": 6, "yields": 32, "replans": 59}
+{"n": 12, "seed": 3, "tp": 275.1428571428571, "max_blocked_streak": 0, "blocked_at_end": 0, "near_collisions": 0, "obstruction_blocks": 0, "move_aborts": 0, "yields": 0, "replans": 0}
+{"n": 12, "seed": 4, "tp": 259.7142857142857, "max_blocked_streak": 65, "blocked_at_end": 0, "near_collisions": 9, "obstruction_blocks": 21, "move_aborts": 0, "yields": 9, "replans": 13}
+{"n": 12, "seed": 1, "tp": 252.0, "max_blocked_streak": 88, "blocked_at_end": 0, "near_collisions": 4, "obstruction_blocks": 13, "move_aborts": 0, "yields": 5, "replans": 24}
+{"n": 12, "seed": 2, "tp": 254.57142857142856, "max_blocked_streak": 9, "blocked_at_end": 0, "near_collisions": 6, "obstruction_blocks": 9, "move_aborts": 1, "yields": 6, "replans": 6}
+{"n": 20, "seed": 4, "tp": 318.85714285714283, "max_blocked_streak": 195, "blocked_at_end": 0, "near_collisions": 21, "obstruction_blocks": 76, "move_aborts": 4, "yields": 24, "replans": 76}

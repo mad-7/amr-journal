@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+# LaTeX build artefacts
+papers/**/*.aux
+papers/**/*.log
+papers/**/*.blg
+papers/**/*.fls
+papers/**/*.fdb_latexmk
+papers/**/*.out
+papers/**/*.synctex.gz
+# results: only the H1 files are tracked; H2 rows (results/h2/) stay local
+results/*
+!results/README.md
+!results/h1/
+results/h1/*
+!results/h1/main_v3.jsonl
+!results/h1/sensitivity_v2.jsonl
+!results/h1/baseline_blocking.jsonl
+!results/h1/check_v3.jsonl
